@@ -1,0 +1,36 @@
+[0.031s] Invoking command in '/app/Examples/ROS2/build/orb_slam2_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jules/ros2_humble/install/ament_uncrustify:/home/jules/ros2_humble/install/tracetools_trace:/home/jules/ros2_humble/install/tracetools_read:/home/jules/ros2_humble/install/rpyutils:/home/jules/ros2_humble/install/rosidl_cli:/home/jules/ros2_humble/install/launch_pytest:/home/jules/ros2_humble/install/launch_testing:/home/jules/ros2_humble/install/launch_yaml:/home/jules/ros2_humble/install/launch_xml:/home/jules/ros2_humble/install/launch:/home/jules/ros2_humble/install/osrf_pycommon:/home/jules/ros2_humble/install/domain_coordinator:/home/jules/ros2_humble/install/ament_xmllint:/home/jules/ros2_humble/install/ament_pyflakes:/home/jules/ros2_humble/install/ament_pycodestyle:/home/jules/ros2_humble/install/ament_pep257:/home/jules/ros2_humble/install/ament_pclint:/home/jules/ros2_humble/install/ament_package:/home/jules/ros2_humble/install/ament_mypy:/home/jules/ros2_humble/install/ament_lint_cmake:/home/jules/ros2_humble/install/ament_flake8:/home/jules/ros2_humble/install/ament_copyright:/home/jules/ros2_humble/install/ament_lint:/home/jules/ros2_humble/install/ament_index_python:/home/jules/ros2_humble/install/ament_cpplint:/home/jules/ros2_humble/install/ament_cppcheck:/home/jules/ros2_humble/install/ament_clang_tidy:/home/jules/ros2_humble/install/ament_clang_format DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /app/Examples/ROS2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/app/Examples/ROS2/install/orb_slam2_ros
+[0.042s] /usr/bin/cmake: /home/jules/ros2_humble/install/libcurl_vendor/opt/libcurl_vendor/lib/libcurl.so.4: no version information available (required by /usr/bin/cmake)
+[0.348s] -- The C compiler identification is GNU 13.3.0
+[0.488s] -- The CXX compiler identification is GNU 13.3.0
+[0.570s] -- Detecting C compiler ABI info
+[0.733s] -- Detecting C compiler ABI info - done
+[0.748s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.748s] -- Detecting C compile features
+[0.749s] -- Detecting C compile features - done
+[0.775s] -- Detecting CXX compiler ABI info
+[0.945s] -- Detecting CXX compiler ABI info - done
+[0.961s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.962s] -- Detecting CXX compile features
+[0.962s] -- Detecting CXX compile features - done
+[0.990s] -- Found ament_cmake: 1.3.12 (/home/jules/ros2_humble/install/ament_cmake/share/ament_cmake/cmake)
+[2.273s] -- Found Python3: /home/jules/.pyenv/shims/python3 (found version "3.12.3") found components: Interpreter
+[2.713s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.050s] CMake Error at CMakeLists.txt:6 (find_package):
+[3.050s]   By not providing "Findrclcpp.cmake" in CMAKE_MODULE_PATH this project has
+[3.050s]   asked CMake to find a package configuration file provided by "rclcpp", but
+[3.050s]   CMake did not find one.
+[3.050s]
+[3.050s]   Could not find a package configuration file provided by "rclcpp" with any
+[3.050s]   of the following names:
+[3.050s]
+[3.050s]     rclcppConfig.cmake
+[3.050s]     rclcpp-config.cmake
+[3.051s]
+[3.051s]   Add the installation prefix of "rclcpp" to CMAKE_PREFIX_PATH or set
+[3.051s]   "rclcpp_DIR" to a directory containing one of the above files.  If "rclcpp"
+[3.051s]   provides a separate development package or SDK, be sure it has been
+[3.051s]   installed.
+[3.051s]
+[3.051s]
+[3.051s] -- Configuring incomplete, errors occurred!
+[3.058s] Invoked command in '/app/Examples/ROS2/build/orb_slam2_ros' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jules/ros2_humble/install/ament_uncrustify:/home/jules/ros2_humble/install/tracetools_trace:/home/jules/ros2_humble/install/tracetools_read:/home/jules/ros2_humble/install/rpyutils:/home/jules/ros2_humble/install/rosidl_cli:/home/jules/ros2_humble/install/launch_pytest:/home/jules/ros2_humble/install/launch_testing:/home/jules/ros2_humble/install/launch_yaml:/home/jules/ros2_humble/install/launch_xml:/home/jules/ros2_humble/install/launch:/home/jules/ros2_humble/install/osrf_pycommon:/home/jules/ros2_humble/install/domain_coordinator:/home/jules/ros2_humble/install/ament_xmllint:/home/jules/ros2_humble/install/ament_pyflakes:/home/jules/ros2_humble/install/ament_pycodestyle:/home/jules/ros2_humble/install/ament_pep257:/home/jules/ros2_humble/install/ament_pclint:/home/jules/ros2_humble/install/ament_package:/home/jules/ros2_humble/install/ament_mypy:/home/jules/ros2_humble/install/ament_lint_cmake:/home/jules/ros2_humble/install/ament_flake8:/home/jules/ros2_humble/install/ament_copyright:/home/jules/ros2_humble/install/ament_lint:/home/jules/ros2_humble/install/ament_index_python:/home/jules/ros2_humble/install/ament_cpplint:/home/jules/ros2_humble/install/ament_cppcheck:/home/jules/ros2_humble/install/ament_clang_tidy:/home/jules/ros2_humble/install/ament_clang_format DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /app/Examples/ROS2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/app/Examples/ROS2/install/orb_slam2_ros
